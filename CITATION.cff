@@ -16,25 +16,22 @@ authors:
     country: TR
 title: "Benchmarking GNN Inference on the Intel Core Ultra NPU: A Latency, Quantization, and Energy Analysis"
 abstract: >
-  Neural Processing Units (NPUs) in consumer processors such as Intel Core Ultra (Meteor Lake)
-  promise energy-efficient inference at the edge. This paper measures 14 models—Graph Neural Networks
-  (GNNs), convolutional networks, and vision transformers—on the CPU, integrated GPU (iGPU), and NPU
-  of a Core Ultra 5 125H platform running OpenVINO, across three Open Graph Benchmark datasets
-  (ogbn-arxiv, ogbn-proteins, ogbn-products). The NPU delivers strong FP32 performance for dense vision
-  models (MobileNetV2: 1.90 ms, ResNet50: 3.94 ms, ViT-Tiny: 9.10 ms, 4.5-11.4x over CPU), but offers
-  negligible to negative returns for GNN workloads—the iGPU delivers the lowest latency for most
-  evaluated GNN architectures. For most GNNs, NPU latency remains close to CPU; SGC
-  INT8 exhibits a 2.2x regression over FP32 (173.90 ms vs. 78.59 ms), the requested MPNN NPU
-  configuration executes on CPU,
-  and three architectures (GAT, GATv2, EfficientNet-B0) fail INT8 compilation. NPU power isolation
-  was unavailable through the SoCWatch PMT interface; CPU and iGPU measurements show comparable package
-  power (9.1-12.5 W), with INT8 offering at best 18% energy reduction on CPU. These findings indicate
-  that while the Meteor Lake NPU is a capable accelerator for supported dense vision inference, the
-  evaluated OpenVINO 2024.1 path has important limitations for sparse graph workloads, particularly
-  under quantization. The benchmarking suite and processed artifacts are released at
-  https://yusufarbc.github.io/intel-npu-gnn-benchmarking/.
+  Neural processing units (NPUs) in client systems-on-chip (SoCs) target low-power inference, but
+  their behavior on sparse graph neural networks (GNNs) remains underexplored. We characterize 14
+  GNN, CNN, and transformer models across the CPU, integrated GPU (iGPU), and NPU of an Intel Core
+  Ultra platform using OpenVINO 2024.1. GNN experiments use fixed-shape graph inputs derived from
+  three Open Graph Benchmark datasets. The NPU provides substantial CPU-relative speedups for selected
+  dense FP32 models, including MobileNetV2 (4.5x), ResNet-50 (8.0x), and ViT-Tiny (11.4x), whereas
+  it provides little benefit over the CPU for most evaluated GNNs and the iGPU achieves the lowest
+  latency for most GNN configurations. INT8 behavior is model-dependent: several models show
+  marginal gains, SGC regresses by 2.2x, and three architectures yield no executable INT8
+  configuration. Package-level measurements for selected CPU and iGPU configurations fall within
+  9-12.5 W; direct NPU power isolation is unavailable. These results show that backend selection
+  depends strongly on model structure, quantization compatibility, and verified device assignment.
+  The suite is available at https://yusufarbc.github.io/intel-npu-gnn-benchmarking/.
 version: "1.0.0"
 date-released: "2026-06-01"
+doi: "10.1109/HPEC72120.2026.11802129"
 url: "https://github.com/yusufarbc/intel-npu-gnn-benchmarking"
 repository-code: "https://github.com/yusufarbc/intel-npu-gnn-benchmarking"
 license: MIT
@@ -48,7 +45,7 @@ keywords:
   - OpenVINO
   - ONNX Runtime
   - INT8 quantization
-  - edge AI
+  - edge inference
 preferred-citation:
   type: conference-paper
   authors:
@@ -66,5 +63,17 @@ preferred-citation:
       country: TR
   title: "Benchmarking GNN Inference on the Intel Core Ultra NPU: A Latency, Quantization, and Energy Analysis"
   collection-title: "2026 IEEE High Performance Extreme Computing Conference (HPEC)"
+  conference:
+    name: "2026 IEEE High Performance Extreme Computing Conference (HPEC)"
+    city: "Boston"
+    region: "MA"
+    country: "US"
+  publisher:
+    name: "IEEE"
   year: 2026
-  url: "https://yusufarbc.github.io/intel-npu-gnn-benchmarking/"
+  month: 9
+  start: 1
+  end: 7
+  issn: "2643-1971"
+  doi: "10.1109/HPEC72120.2026.11802129"
+  url: "https://ieeexplore.ieee.org/document/11802129"

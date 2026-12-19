@@ -2,9 +2,11 @@
 
 **A reproducible characterization of GNN, CNN, and transformer inference on a power-constrained Intel Meteor Lake client platform.**
 
-[![IEEE HPEC 2026](https://img.shields.io/badge/IEEE%20HPEC-2026-00629B.svg)](https://ieee-hpec.org/)
+[![IEEE HPEC 2026](https://img.shields.io/badge/IEEE%20HPEC-2026-00629B.svg)](https://2026.ieee-hpec.org/)
+[![IEEE Xplore](https://img.shields.io/badge/IEEE%20Xplore-11802129-00629B.svg)](https://ieeexplore.ieee.org/document/11802129)
+[![DOI](https://img.shields.io/badge/DOI-10.1109%2FHPEC72120.2026.11802129-00629B.svg)](https://doi.org/10.1109/HPEC72120.2026.11802129)
 [![Interactive poster](https://img.shields.io/badge/Interactive%20poster-GitHub%20Pages-7B2CBF.svg)](https://yusufarbc.github.io/intel-npu-gnn-benchmarking/)
-[![Paper](https://img.shields.io/badge/Paper-camera--ready-B31B1B.svg)](paper/paper.pdf)
+[![Paper](https://img.shields.io/badge/Paper-PDF-B31B1B.svg)](paper/paper.pdf)
 [![Meteor Lake Overview](https://img.shields.io/badge/Intel-Meteor%20Lake%20Architecture%20Overview-0071C5.svg)](Meteor%20Lake%20Architecture%20Overview.pdf)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2EA44F.svg)](LICENSE)
 
@@ -60,8 +62,10 @@
 
 | Resource | What it provides |
 |---|---|
+| [Published paper (IEEE Xplore)](https://ieeexplore.ieee.org/document/11802129) | Official IEEE HPEC 2026 publication (`doi: 10.1109/HPEC72120.2026.11802129`) |
+| [IEEE HPEC 2026 Proceedings](https://ieee-hpec.org/2026-hpec-proceedings-0915/) | Conference proceedings listing ([IEEE HPEC 2026](https://2026.ieee-hpec.org/)) |
 | [Interactive poster](https://yusufarbc.github.io/intel-npu-gnn-benchmarking/) | Six-slide visual summary for the IEEE HPEC 2026 poster session |
-| [Camera-ready paper](paper/paper.pdf) | Full methodology, analysis, limitations, and references |
+| [Camera-ready paper (local PDF)](paper/paper.pdf) | Full methodology, analysis, limitations, and references |
 | [Benchmark notebook](npu_gnn_benchmarking.ipynb) | End-to-end experiment and figure pipeline |
 | [Meteor Lake Architecture Overview](Meteor%20Lake%20Architecture%20Overview.pdf) | Official Intel architecture document for the evaluated platform |
 
@@ -123,14 +127,25 @@ The root [`requirements.txt`](requirements.txt) tracks the maintained environmen
 
 ## Citation
 
+Published in the **2026 IEEE High Performance Extreme Computing Conference (HPEC)** ([conference website](https://2026.ieee-hpec.org/) · [proceedings](https://ieee-hpec.org/2026-hpec-proceedings-0915/) · [IEEE Xplore](https://ieeexplore.ieee.org/document/11802129)).
+
+> Y. T. Arabaci, E. Demiral, and Ö. F. Acar, "Benchmarking GNN Inference on the Intel Core Ultra NPU: A Latency, Quantization, and Energy Analysis," *2026 IEEE High Performance Extreme Computing Conference (HPEC)*, Boston, MA, USA, 2026, pp. 1–7, doi: [10.1109/HPEC72120.2026.11802129](https://doi.org/10.1109/HPEC72120.2026.11802129).
+
 If you use the benchmark suite or results, cite the paper and repository metadata in [`CITATION.cff`](CITATION.cff):
 
 ```bibtex
 @inproceedings{arabaci2026gnnnpu,
+  author    = {Arabaci, Yusuf Talha and Demiral, Emrullah and Acar, {\"O}mer Faruk},
   title     = {Benchmarking GNN Inference on the Intel Core Ultra NPU: A Latency, Quantization, and Energy Analysis},
-  author    = {Arabaci, Yusuf Talha and Demiral, Emrullah and Acar, Omer Faruk},
   booktitle = {2026 IEEE High Performance Extreme Computing Conference (HPEC)},
-  year      = {2026}
+  address   = {Boston, MA, USA},
+  month     = {Sep.},
+  year      = {2026},
+  pages     = {1--7},
+  publisher = {IEEE},
+  issn      = {2643-1971},
+  doi       = {10.1109/HPEC72120.2026.11802129},
+  url       = {https://ieeexplore.ieee.org/document/11802129}
 }
 ```
 

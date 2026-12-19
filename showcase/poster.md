@@ -97,7 +97,7 @@ The Arc iGPU generally achieves the lowest latency across the evaluated GNN work
 <div class="bg-slate-50 border border-slate-200 rounded p-1 px-2.5 text-[10px] leading-snug text-slate-600">
 <span class="font-bold text-slate-800 text-[10.5px]">Explore paper, code & data:</span>
 <div class="text-[9.5px] font-mono leading-tight mt-0.5">
-<span class="text-slate-500 font-sans">Poster:</span> <a href="https://yusufarbc.github.io/intel-npu-gnn-benchmarking/" target="_blank" class="text-blue-600 hover:underline">yusufarbc.github.io/intel-npu-gnn-benchmarking/</a><br/>
+<span class="text-slate-500 font-sans">IEEE Xplore:</span> <a href="https://ieeexplore.ieee.org/document/11802129" target="_blank" class="text-blue-600 hover:underline">doi:10.1109/HPEC72120.2026.11802129</a><br/>
 <span class="text-slate-500 font-sans">Repo:</span> <a href="https://github.com/yusufarbc/intel-npu-gnn-benchmarking" target="_blank" class="text-blue-600 hover:underline">github.com/yusufarbc/intel-npu-gnn-benchmarking</a>
 </div>
 </div>
@@ -319,7 +319,11 @@ farukacar@karabuk.edu.tr
 </div>
 </div>
 <div class="text-[11px] text-slate-500 mt-0.5">
-Explore paper, code, raw data & reproduction: 
+Published paper:
+<a href="https://ieeexplore.ieee.org/document/11802129" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-semibold">
+IEEE Xplore (DOI: 10.1109/HPEC72120.2026.11802129) ↗
+</a>
+· Code &amp; data:
 <a href="https://github.com/yusufarbc/intel-npu-gnn-benchmarking" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-semibold">
 github.com/yusufarbc/intel-npu-gnn-benchmarking ↗
 </a>

@@ -1,6 +1,10 @@
-# Paper - IEEE HPEC 2026 Camera-Ready Manuscript
+# Paper - IEEE HPEC 2026 Manuscript
 
-LaTeX source for the accepted IEEE HPEC 2026 paper.
+LaTeX source for the published IEEE HPEC 2026 paper:
+
+- **IEEE Xplore:** <https://ieeexplore.ieee.org/document/11802129>
+- **DOI:** [10.1109/HPEC72120.2026.11802129](https://doi.org/10.1109/HPEC72120.2026.11802129)
+- **Proceedings:** [IEEE HPEC 2026 Proceedings](https://ieee-hpec.org/2026-hpec-proceedings-0915/) ([IEEE HPEC 2026](https://2026.ieee-hpec.org/))
 
 ## Contents
 

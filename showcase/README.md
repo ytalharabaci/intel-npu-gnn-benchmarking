@@ -1,6 +1,6 @@
 # Interactive HPEC Poster
 
-This directory contains the Slidev presentation for the paper **“Benchmarking GNN Inference on the Intel Core Ultra NPU: A Latency, Quantization, and Energy Analysis.”**
+This directory contains the Slidev presentation for the published IEEE HPEC 2026 paper **“Benchmarking GNN Inference on the Intel Core Ultra NPU: A Latency, Quantization, and Energy Analysis”** ([IEEE Xplore](https://ieeexplore.ieee.org/document/11802129) · DOI: [10.1109/HPEC72120.2026.11802129](https://doi.org/10.1109/HPEC72120.2026.11802129) · [HPEC 2026 Proceedings](https://ieee-hpec.org/2026-hpec-proceedings-0915/)).
 
 | Source | Role |
 |---|---|
