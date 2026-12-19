@@ -9,7 +9,7 @@ This directory contains the Slidev presentation for the published IEEE HPEC 2026
 
 The public interactive poster is available at:
 
-<https://yusufarbc.github.io/intel-npu-gnn-benchmarking/>
+<https://ytalharabaci.github.io/intel-npu-gnn-benchmarking/>
 
 ## Structure of the Six-Slide Poster
 

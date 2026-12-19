@@ -5,7 +5,7 @@
 [![IEEE HPEC 2026](https://img.shields.io/badge/IEEE%20HPEC-2026-00629B.svg)](https://2026.ieee-hpec.org/)
 [![IEEE Xplore](https://img.shields.io/badge/IEEE%20Xplore-11802129-00629B.svg)](https://ieeexplore.ieee.org/document/11802129)
 [![DOI](https://img.shields.io/badge/DOI-10.1109%2FHPEC72120.2026.11802129-00629B.svg)](https://doi.org/10.1109/HPEC72120.2026.11802129)
-[![Interactive poster](https://img.shields.io/badge/Interactive%20poster-GitHub%20Pages-7B2CBF.svg)](https://yusufarbc.github.io/intel-npu-gnn-benchmarking/)
+[![Interactive poster](https://img.shields.io/badge/Interactive%20poster-GitHub%20Pages-7B2CBF.svg)](https://ytalharabaci.github.io/intel-npu-gnn-benchmarking/)
 [![Paper](https://img.shields.io/badge/Paper-PDF-B31B1B.svg)](paper/paper.pdf)
 [![Meteor Lake Overview](https://img.shields.io/badge/Intel-Meteor%20Lake%20Architecture%20Overview-0071C5.svg)](Meteor%20Lake%20Architecture%20Overview.pdf)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2EA44F.svg)](LICENSE)
@@ -64,7 +64,7 @@
 |---|---|
 | [Published paper (IEEE Xplore)](https://ieeexplore.ieee.org/document/11802129) | Official IEEE HPEC 2026 publication (`doi: 10.1109/HPEC72120.2026.11802129`) |
 | [IEEE HPEC 2026 Proceedings](https://ieee-hpec.org/2026-hpec-proceedings-0915/) | Conference proceedings listing ([IEEE HPEC 2026](https://2026.ieee-hpec.org/)) |
-| [Interactive poster](https://yusufarbc.github.io/intel-npu-gnn-benchmarking/) | Six-slide visual summary for the IEEE HPEC 2026 poster session |
+| [Interactive poster](https://ytalharabaci.github.io/intel-npu-gnn-benchmarking/) | Six-slide visual summary for the IEEE HPEC 2026 poster session |
 | [Camera-ready paper (local PDF)](paper/paper.pdf) | Full methodology, analysis, limitations, and references |
 | [Benchmark notebook](npu_gnn_benchmarking.ipynb) | End-to-end experiment and figure pipeline |
 | [Meteor Lake Architecture Overview](Meteor%20Lake%20Architecture%20Overview.pdf) | Official Intel architecture document for the evaluated platform |
@@ -103,7 +103,7 @@ Latency includes provider dispatch and required host-device transfers after warm
 ## Run the benchmark
 
 ```bash
-git clone https://github.com/yusufarbc/intel-npu-gnn-benchmarking.git
+git clone https://github.com/ytalharabaci/intel-npu-gnn-benchmarking.git
 cd intel-npu-gnn-benchmarking
 python -m venv .venv
 python -m pip install -r requirements.txt
@@ -154,4 +154,4 @@ If you use the benchmark suite or results, cite the paper and repository metadat
 **Yusuf Talha Arabacı · Emrullah Demiral · Ömer Faruk Acar**<br>
 Department of Software Engineering, Karabük University
 
-Released under the [MIT License](LICENSE). Questions and reproducibility reports are welcome through [GitHub Issues](https://github.com/yusufarbc/intel-npu-gnn-benchmarking/issues).
+Released under the [MIT License](LICENSE). Questions and reproducibility reports are welcome through [GitHub Issues](https://github.com/ytalharabaci/intel-npu-gnn-benchmarking/issues).

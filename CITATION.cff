@@ -28,12 +28,12 @@ abstract: >
   configuration. Package-level measurements for selected CPU and iGPU configurations fall within
   9-12.5 W; direct NPU power isolation is unavailable. These results show that backend selection
   depends strongly on model structure, quantization compatibility, and verified device assignment.
-  The suite is available at https://yusufarbc.github.io/intel-npu-gnn-benchmarking/.
+  The suite is available at https://ytalharabaci.github.io/intel-npu-gnn-benchmarking/.
 version: "1.0.0"
 date-released: "2026-06-01"
 doi: "10.1109/HPEC72120.2026.11802129"
-url: "https://github.com/yusufarbc/intel-npu-gnn-benchmarking"
-repository-code: "https://github.com/yusufarbc/intel-npu-gnn-benchmarking"
+url: "https://github.com/ytalharabaci/intel-npu-gnn-benchmarking"
+repository-code: "https://github.com/ytalharabaci/intel-npu-gnn-benchmarking"
 license: MIT
 keywords:
   - graph neural networks

@@ -98,7 +98,7 @@ The Arc iGPU generally achieves the lowest latency across the evaluated GNN work
 <span class="font-bold text-slate-800 text-[10.5px]">Explore paper, code & data:</span>
 <div class="text-[9.5px] font-mono leading-tight mt-0.5">
 <span class="text-slate-500 font-sans">IEEE Xplore:</span> <a href="https://ieeexplore.ieee.org/document/11802129" target="_blank" class="text-blue-600 hover:underline">doi:10.1109/HPEC72120.2026.11802129</a><br/>
-<span class="text-slate-500 font-sans">Repo:</span> <a href="https://github.com/yusufarbc/intel-npu-gnn-benchmarking" target="_blank" class="text-blue-600 hover:underline">github.com/yusufarbc/intel-npu-gnn-benchmarking</a>
+<span class="text-slate-500 font-sans">Repo:</span> <a href="https://github.com/ytalharabaci/intel-npu-gnn-benchmarking" target="_blank" class="text-blue-600 hover:underline">github.com/ytalharabaci/intel-npu-gnn-benchmarking</a>
 </div>
 </div>
 </div>
@@ -318,19 +318,19 @@ farukacar@karabuk.edu.tr
 </a>
 </div>
 </div>
-<div class="text-[11px] text-slate-500 mt-0.5">
+<div class="text-[11px] text-slate-500 mt-0.5 leading-snug">
 Published paper:
 <a href="https://ieeexplore.ieee.org/document/11802129" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-semibold">
 IEEE Xplore (DOI: 10.1109/HPEC72120.2026.11802129) ↗
-</a>
-· Code &amp; data:
-<a href="https://github.com/yusufarbc/intel-npu-gnn-benchmarking" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-semibold">
-github.com/yusufarbc/intel-npu-gnn-benchmarking ↗
+</a><br/>
+Code &amp; data:
+<a href="https://github.com/ytalharabaci/intel-npu-gnn-benchmarking" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-semibold">
+github.com/ytalharabaci/intel-npu-gnn-benchmarking ↗
 </a>
 </div>
 </div>
 <div class="col-span-3 text-center flex flex-col items-center justify-center">
-<a href="https://github.com/yusufarbc/intel-npu-gnn-benchmarking" target="_blank" rel="noopener noreferrer">
+<a href="https://github.com/ytalharabaci/intel-npu-gnn-benchmarking" target="_blank" rel="noopener noreferrer">
 <img src="/qrcode.png" class="w-24 h-24 mx-auto rounded border border-slate-200 p-1 bg-white hover:opacity-90 transition-opacity shadow-sm" alt="QR code" />
 </a>
 <span class="text-[10px] text-slate-500 mt-1 font-medium">Scan for Repo & Paper</span>
